@@ -2,9 +2,9 @@
 
 [![LinkedIn: Lalith Alpuri](https://img.shields.io/badge/LinkedIn-Lalith%20Alpuri-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalith-alpuri/)
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
-[![ALPURIS OS: 35 Passed](https://img.shields.io/badge/ALPURIS%20OS-35%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
-[![EpisodAI: 56 Passed](https://img.shields.io/badge/EpisodAI-56%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
-[![Episoda Core MCP: 18 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-18%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
+[![ALPURIS OS: 46 Passed](https://img.shields.io/badge/ALPURIS%20OS-46%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
+[![EpisodAI: 73 Passed](https://img.shields.io/badge/EpisodAI-73%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
+[![Episoda Core MCP: 44 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-44%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
 
 **Lalith Alpuri (also written Alpuri Lalith) · Nashik, Maharashtra, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
@@ -30,7 +30,7 @@ The [project home](https://lalithbuilds.github.io/) and the three repositories a
 
 ALPURIS OS is a local-first simulation and operating layer for living autonomous agent metropolises. It combines 100 AI citizens, dual-speed PIANO-style cognition, persistent world memory, real-time city systems, a streaming newsroom, command APIs, and an interactive 3D WebGL voxel city.
 
-- **Production baseline:** 35/35 tests passing.
+- **Production baseline:** 46/46 tests passing.
 - **Runtime focus:** Python backend, Three.js/WebGL frontend, server-sent events, gzip state snapshots, local workspace APIs, and Docker packaging.
 - **Recent hardening:** repo-relative runtime paths, portable production tests, and a security policy for safe deployment boundaries.
 
@@ -38,7 +38,7 @@ ALPURIS OS is a local-first simulation and operating layer for living autonomous
 
 EpisodAI is the high-performance memory layer in the ecosystem: a local MCP server for long-term agent memory, hybrid retrieval, SQLite WAL persistence, Obsidian-style knowledge workflows, and hardware-aware acceleration paths.
 
-- **Production baseline:** 56 tests passing, 3 skipped.
+- **Production baseline:** 73/73 tests passing.
 - **Runtime focus:** Python package, MCP tooling, HTTP bridge, vector and graph memory, benchmark scripts, multilingual docs, and security/contribution policies.
 - **Recent hardening:** HTTP gateway concurrency improved for bursty multi-agent requests, with CI wording cleaned up to avoid stale test-count claims.
 
@@ -46,7 +46,7 @@ EpisodAI is the high-performance memory layer in the ecosystem: a local MCP serv
 
 Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-backed MCP server for fast local recall without external services, cloud APIs, Docker, or embedding infrastructure.
 
-- **Production baseline:** 18/18 tests passing.
+- **Production baseline:** 44/44 tests passing.
 - **Runtime focus:** standard-library Python, SQLite FTS5, local memory CLI, MCP server entrypoints, and simple offline deployment.
 - **Best fit:** agents that need reliable local memory with minimal setup and low operational risk.
 
@@ -77,9 +77,9 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 
 | Repository | Current baseline |
 | :--- | :--- |
-| [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | 35 tests passing |
-| [EpisodAI](https://github.com/lalithbuilds/episodai) | 56 tests passing, 3 skipped |
-| [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | 18 tests passing |
+| [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | 46 tests passing |
+| [EpisodAI](https://github.com/lalithbuilds/episodai) | 73/73 tests passing |
+| [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | 44 tests passing |
 
 ---
 
