@@ -4,7 +4,7 @@
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
 [![ALPURIS OS: 46 Passed](https://img.shields.io/badge/ALPURIS%20OS-46%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
 [![EpisodAI: 73 Passed](https://img.shields.io/badge/EpisodAI-73%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
-[![Episoda Core MCP: 44 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-44%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
+[![Episoda Core MCP: 48 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-48%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
 
 **Lalith Alpuri (also written Alpuri Lalith) · Bengaluru · Nashik · Kanpur, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
@@ -46,7 +46,7 @@ EpisodAI is the high-performance memory layer in the ecosystem: a local MCP serv
 
 Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-backed MCP server for fast local recall without external services, cloud APIs, Docker, or embedding infrastructure.
 
-- **Production baseline:** 44/44 tests passing.
+- **Production baseline:** 48/48 tests passing.
 - **Runtime focus:** standard-library Python, SQLite FTS5, local memory CLI, MCP server entrypoints, and simple offline deployment.
 - **Best fit:** agents that need reliable local memory with minimal setup and low operational risk.
 
@@ -80,7 +80,7 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 | :--- | :--- |
 | [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | 46 tests passing |
 | [EpisodAI](https://github.com/lalithbuilds/episodai) | 73/73 tests passing |
-| [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | 44 tests passing |
+| [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | 48 tests passing |
 
 ---
 
