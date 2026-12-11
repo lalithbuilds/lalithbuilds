@@ -8,6 +8,8 @@
 [![ALPURIS OS: 46 Passed](https://img.shields.io/badge/ALPURIS%20OS-46%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
 [![EpisodAI: 73 Passed](https://img.shields.io/badge/EpisodAI-73%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
 [![Episoda Core MCP: 48 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-48%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
+[![EpisodAI: listed on TensorBlock](https://img.shields.io/badge/TensorBlock-EpisodAI%20listed-6C47FF.svg)](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)
+[![EpisodAI: listed on Glama](https://img.shields.io/badge/Glama-EpisodAI%20listed-0EA5A5.svg)](https://glama.ai/mcp/servers/lalithbuilds/episodai)
 
 **Lalith Alpuri (also written Alpuri Lalith) · Bengaluru · Nashik · Kanpur, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
