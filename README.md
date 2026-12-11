@@ -13,7 +13,7 @@
 
 **Lalith Alpuri (also written Alpuri Lalith) · Bengaluru · Nashik · Kanpur, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
-Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp), and [VANTA Pictures](https://lalithbuilds.github.io/vanta-pictures/). Building autonomous multi-agent runtimes and local memory tools for AI developers.
+Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp). Building autonomous multi-agent runtimes and local memory tools for AI developers.
 
 **Name and identity:** Lalith Alpuri is also written **Alpuri Lalith** in family-name-first order. The names refer to the same person. I publish these projects as **@lalithbuilds**. See the [canonical profile](https://lalithbuilds.github.io/about.html) for a concise bio and links to the public source repositories.
 
@@ -25,7 +25,6 @@ Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](
 
 I build local-first AI systems that developers can inspect and run themselves. ALPURIS OS is the multi-agent simulation. EpisodAI and Episoda Core MCP are two different approaches to persistent agent memory through the Model Context Protocol: one focuses on richer retrieval and workflows, the other on a small Python and SQLite setup.
 
-The [project home](https://lalithbuilds.github.io/) and the repositories above are the authoritative references for this work. [VANTA Pictures](https://lalithbuilds.github.io/vanta-pictures/) is the independent film-studio site on the creative side of the same work.
 
 ---
 
@@ -64,7 +63,6 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 | Multi-agent world | [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | Living city simulation, autonomous citizens, visual runtime, command APIs |
 | Advanced memory | [EpisodAI](https://github.com/lalithbuilds/episodai) | High-performance cognitive memory, hybrid retrieval, MCP server, benchmarks |
 | Minimal memory | [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | Zero-dependency SQLite memory for local coding agents |
-| Film & narrative | [VANTA Pictures](https://github.com/lalithbuilds/vanta-pictures) | Independent film-studio site, live at [/vanta-pictures](https://lalithbuilds.github.io/vanta-pictures/) |
 | MCP research | [awesome-mcp-servers](https://github.com/lalithbuilds?tab=repositories&q=awesome-mcp) | Curated MCP ecosystem references and forks |
 
 ---
