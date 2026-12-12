@@ -4,6 +4,7 @@
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
 [![EpisodAI on PyPI](https://img.shields.io/pypi/v/episodai?label=EpisodAI%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/episodai/)
 [![Episoda Core MCP on PyPI](https://img.shields.io/pypi/v/episoda-core-mcp?label=Episoda%20Core%20MCP%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/episoda-core-mcp/)
+[![membench-mcp on PyPI](https://img.shields.io/pypi/v/membench-mcp?label=membench-mcp%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/membench-mcp/)
 [![ALPURIS OS on PyPI](https://img.shields.io/pypi/v/alpuris-os?label=ALPURIS%20OS%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/alpuris-os/)
 [![ALPURIS OS: 46 Passed](https://img.shields.io/badge/ALPURIS%20OS-46%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
 [![EpisodAI: 73 Passed](https://img.shields.io/badge/EpisodAI-73%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
@@ -56,6 +57,16 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 
 ---
 
+### 📏 [membench-mcp](https://github.com/lalithbuilds/membench-mcp) — The Neutral Benchmark for MCP Memory Servers
+
+membench-mcp is the referee for agent-memory benchmarks: a stdlib-only Python harness that spawns any MCP memory server over stdio as a black box and measures recall, pollution resistance, temporal freshness (supersession / stale surfacing), and injection resistance with isolated, reproducible runs.
+
+- **Live CI-verified leaderboard:** weekly runs at [lalithbuilds.github.io/membench-mcp](https://lalithbuilds.github.io/membench-mcp/leaderboard.html).
+- **Self-audit proof:** the flagship memory server EpisodAI scored temporal supersession 0.04 in v0.2.0, was fixed in v2.2.0, and re-scored **1.00** — published before/after in the [self-audit blog post](https://lalithbuilds.github.io/blog/self-audit-benchmark.html).
+- **Install:** `pip install membench-mcp` (PyPI: [membench-mcp](https://pypi.org/project/membench-mcp/)).
+
+---
+
 ## Ecosystem Map
 
 | Layer | Repository | Role |
@@ -74,6 +85,17 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 - **Production claims need verification:** back public claims with tests, benchmarks, CI, security notes, or explicit limitations.
 - **Agent systems need guardrails:** expose powerful tools through scoped APIs, documented boundaries, and recoverable workflows.
 - **Fast iteration, clean evidence:** ship improvements with passing tests and repository state that matches GitHub.
+
+---
+
+## Recognition
+
+- **[XERJ Corpus Hub](https://github.com/xerj-org/xerj)** — selected EpisodAI's ACT-R decay, AMX throughput benchmarks and transparency work for its public index of reference code solutions that coding agents consult.
+- **[TensorBlock](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)** — included EpisodAI in the TensorBlock awesome-mcp-servers collection and provisioned a public agent (`local-memory-recall`) for it on LagrangeCloud.
+- **[Glama MCP directory](https://glama.ai/mcp/servers/lalithbuilds/episodai)** — EpisodAI listed and scored (license A · quality B · maintenance B).
+- **[mcpservers.org](https://mcpservers.org/)** — EpisodAI listed in the community MCP directory.
+- **Official MCP Registry** — EpisodAI ([io.github.lalithbuilds/episodai](https://registry.modelcontextprotocol.io/v0.1/servers?search=lalithbuilds)) and Episoda Core MCP published with PyPI ownership verification.
+- **[is-a.dev](https://github.com/is-a-dev/register/pull/65187)** — `lalithbuilds.is-a.dev` domain registration under community review.
 
 ---
 
