@@ -9,7 +9,7 @@
 [![EpisodAI: listed on TensorBlock](https://img.shields.io/badge/TensorBlock-EpisodAI%20listed-6C47FF.svg)](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)
 [![EpisodAI: listed on Glama](https://img.shields.io/badge/Glama-EpisodAI%20listed-0EA5A5.svg)](https://glama.ai/mcp/servers/lalithbuilds/episodai)
 
-**Lalith Alpuri (also written Alpuri Lalith) · Bengaluru · Nashik · Kanpur, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
+**Lalith Alpuri (also written Alpuri Lalith) · Nashik, Maharashtra, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
 Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp), and [membench-mcp](https://github.com/lalithbuilds/membench-mcp). Building autonomous multi-agent runtimes and local memory tools for AI developers.
 
