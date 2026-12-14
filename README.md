@@ -6,15 +6,12 @@
 [![Episoda Core MCP on PyPI](https://img.shields.io/pypi/v/episoda-core-mcp?label=Episoda%20Core%20MCP%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/episoda-core-mcp/)
 [![membench-mcp on PyPI](https://img.shields.io/pypi/v/membench-mcp?label=membench-mcp%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/membench-mcp/)
 [![ALPURIS OS on PyPI](https://img.shields.io/pypi/v/alpuris-os?label=ALPURIS%20OS%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/alpuris-os/)
-[![ALPURIS OS: 46 Passed](https://img.shields.io/badge/ALPURIS%20OS-46%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/alpuris-os)
-[![EpisodAI: 73 Passed](https://img.shields.io/badge/EpisodAI-73%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episodai)
-[![Episoda Core MCP: 48 Passed](https://img.shields.io/badge/Episoda%20Core%20MCP-48%20Passed-brightgreen.svg)](https://github.com/lalithbuilds/episoda-core-mcp)
 [![EpisodAI: listed on TensorBlock](https://img.shields.io/badge/TensorBlock-EpisodAI%20listed-6C47FF.svg)](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)
 [![EpisodAI: listed on Glama](https://img.shields.io/badge/Glama-EpisodAI%20listed-0EA5A5.svg)](https://glama.ai/mcp/servers/lalithbuilds/episodai)
 
 **Lalith Alpuri (also written Alpuri Lalith) · Bengaluru · Nashik · Kanpur, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
-Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp). Building autonomous multi-agent runtimes and local memory tools for AI developers.
+Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp), and [membench-mcp](https://github.com/lalithbuilds/membench-mcp). Building autonomous multi-agent runtimes and local memory tools for AI developers.
 
 **Name and identity:** Lalith Alpuri is also written **Alpuri Lalith** in family-name-first order. The names refer to the same person. I publish these projects as **@lalithbuilds**. See the [canonical profile](https://lalithbuilds.github.io/about.html) for a concise bio and links to the public source repositories.
 
@@ -62,7 +59,7 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 membench-mcp is the referee for agent-memory benchmarks: a stdlib-only Python harness that spawns any MCP memory server over stdio as a black box and measures recall, pollution resistance, temporal freshness (supersession / stale surfacing), and injection resistance with isolated, reproducible runs.
 
 - **Live CI-verified leaderboard:** weekly runs at [lalithbuilds.github.io/membench-mcp](https://lalithbuilds.github.io/membench-mcp/leaderboard.html).
-- **Self-audit proof:** the flagship memory server EpisodAI scored temporal supersession 0.04 in v0.2.0, was fixed in v2.2.0, and re-scored **1.00** — published before/after in the [self-audit blog post](https://lalithbuilds.github.io/blog/self-audit-benchmark.html).
+- On the membench-mcp 0.3.0 temporal suite, EpisodAI’s supersede accuracy went from [0.04](https://github.com/lalithbuilds/membench-mcp/blob/603ece9fda39184d6233a50b486c6e3304b5ce9c/leaderboard.md#temporal) to [1.00](https://github.com/lalithbuilds/membench-mcp/blob/8f7777c97a5ad0a382074269bab0a59f28a946e6/leaderboard.md#temporal). The test checks whether a correction outranks the outdated fact.
 - **Install:** `pip install membench-mcp` (PyPI: [membench-mcp](https://pypi.org/project/membench-mcp/)).
 
 ---
@@ -74,6 +71,7 @@ membench-mcp is the referee for agent-memory benchmarks: a stdlib-only Python ha
 | Multi-agent world | [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | Living city simulation, autonomous citizens, visual runtime, command APIs |
 | Advanced memory | [EpisodAI](https://github.com/lalithbuilds/episodai) | High-performance cognitive memory, hybrid retrieval, MCP server, benchmarks |
 | Minimal memory | [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | Zero-dependency SQLite memory for local coding agents |
+| Evaluation | [membench-mcp](https://github.com/lalithbuilds/membench-mcp) | Benchmarks memory servers over stdio for recall, freshness, noise and latency |
 | MCP research | [awesome-mcp-servers](https://github.com/lalithbuilds?tab=repositories&q=awesome-mcp) | Curated MCP ecosystem references and forks |
 
 ---
@@ -99,15 +97,9 @@ membench-mcp is the referee for agent-memory benchmarks: a stdlib-only Python ha
 
 ---
 
-## Current Verification Snapshot
+## Continuous integration
 
-| Repository | Current baseline |
-| :--- | :--- |
-| [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os) | 46 tests passing |
-| [EpisodAI](https://github.com/lalithbuilds/episodai) | 73/73 tests passing |
-| [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp) | 48 tests passing |
-
----
+[alpuris-os checks](https://github.com/lalithbuilds/alpuris-os/actions) · [episodai checks](https://github.com/lalithbuilds/episodai/actions) · [episoda-core-mcp checks](https://github.com/lalithbuilds/episoda-core-mcp/actions) · [membench-mcp checks](https://github.com/lalithbuilds/membench-mcp/actions)
 
 ## Activity
 
