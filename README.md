@@ -17,6 +17,8 @@ Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](
 
 [Canonical profile](https://lalithbuilds.github.io/about.html) · [Project home](https://lalithbuilds.github.io/) · [LinkedIn](https://www.linkedin.com/in/lalith-alpuri/) · [X · @LalithAlpuri](https://x.com/LalithAlpuri) · [GitHub Repositories](https://github.com/lalithbuilds?tab=repositories) · [Email](mailto:lalithalpuri.work@gmail.com)
 
+**Technical writing:** [How to read MCP memory benchmarks without overclaiming](https://lalithbuilds.github.io/blog/how-to-read-mcp-memory-benchmarks.html) · [A public self-audit of EpisodAI](https://lalithbuilds.github.io/blog/self-audit-benchmark.html)
+
 ---
 
 ## What I build
