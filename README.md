@@ -6,7 +6,7 @@
 [![Episoda Core MCP on PyPI](https://img.shields.io/pypi/v/episoda-core-mcp?label=Episoda%20Core%20MCP%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/episoda-core-mcp/)
 [![membench-mcp on PyPI](https://img.shields.io/pypi/v/membench-mcp?label=membench-mcp%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/membench-mcp/)
 [![ALPURIS OS on PyPI](https://img.shields.io/pypi/v/alpuris-os?label=ALPURIS%20OS%20on%20PyPI&color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/alpuris-os/)
-[![EpisodAI: listed on TensorBlock](https://img.shields.io/badge/TensorBlock-EpisodAI%20listed-6C47FF.svg)](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)
+[![EpisodAI on MCP Registry](https://img.shields.io/badge/MCP%20Registry-EpisodAI-4C72B0.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest)
 [![EpisodAI: listed on Glama](https://img.shields.io/badge/Glama-EpisodAI%20listed-0EA5A5.svg)](https://glama.ai/mcp/servers/lalithbuilds/episodai)
 
 **Lalith Alpuri (also written Alpuri Lalith) · Nashik, Maharashtra, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
@@ -91,7 +91,7 @@ membench-mcp is an open, stdlib-only Python harness that starts MCP memory serve
 ## Recognition
 
 - **[XERJ Corpus Hub](https://github.com/xerj-org/xerj)** — selected EpisodAI's ACT-R decay, AMX throughput benchmarks and transparency work for its public index of reference code solutions that coding agents consult.
-- **[TensorBlock](https://tensorblock.co/mcp/servers/github-lalithbuilds-episoda-alpha-mcp-f0c9d880)** — included EpisodAI in the TensorBlock awesome-mcp-servers collection and provisioned a public agent (`local-memory-recall`) for it on LagrangeCloud.
+- **Official MCP Registry:** [EpisodAI](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest) and [Episoda Core MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisoda-core-mcp/versions/latest) are active under the io.github.lalithbuilds namespace.
 - **[Glama MCP directory](https://glama.ai/mcp/servers/lalithbuilds/episodai)** — EpisodAI listed and scored (license A · quality B · maintenance B).
 - **[mcpservers.org](https://mcpservers.org/)** — EpisodAI listed in the community MCP directory.
 - **Official MCP Registry** — EpisodAI ([io.github.lalithbuilds/episodai](https://registry.modelcontextprotocol.io/v0.1/servers?search=lalithbuilds)) and Episoda Core MCP published with PyPI ownership verification.
