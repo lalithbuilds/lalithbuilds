@@ -56,9 +56,9 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 
 ---
 
-### 📏 [membench-mcp](https://github.com/lalithbuilds/membench-mcp) — The Neutral Benchmark for MCP Memory Servers
+### 📏 [membench-mcp](https://github.com/lalithbuilds/membench-mcp) — Reproducible Evaluation for MCP Memory Servers
 
-membench-mcp is the referee for agent-memory benchmarks: a stdlib-only Python harness that spawns any MCP memory server over stdio as a black box and measures recall, pollution resistance, temporal freshness (supersession / stale surfacing), and injection resistance with isolated, reproducible runs.
+membench-mcp is an open, stdlib-only Python harness that starts MCP memory servers over stdio as black boxes and measures recall, pollution resistance, temporal freshness (supersession / stale surfacing), and injection resistance in isolated, reproducible runs. Lalith Alpuri also maintains EpisodAI and Episoda Core MCP, two subjects on the leaderboard; treat those entries as first-party evaluations, not independent certification.
 
 - **Live CI-verified leaderboard:** weekly runs at [lalithbuilds.github.io/membench-mcp](https://lalithbuilds.github.io/membench-mcp/leaderboard.html).
 - On the membench-mcp 0.3.0 temporal suite, EpisodAI’s supersede accuracy went from [0.04](https://github.com/lalithbuilds/membench-mcp/blob/603ece9fda39184d6233a50b486c6e3304b5ce9c/leaderboard.md#temporal) to [1.00](https://github.com/lalithbuilds/membench-mcp/blob/8f7777c97a5ad0a382074269bab0a59f28a946e6/leaderboard.md#temporal). The test checks whether a correction outranks the outdated fact.
