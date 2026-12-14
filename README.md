@@ -23,7 +23,7 @@ Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](
 
 ## What I build
 
-I build local-first AI systems that developers can inspect and run themselves. ALPURIS OS is the multi-agent simulation. EpisodAI and Episoda Core MCP are two different approaches to persistent agent memory through the Model Context Protocol: one focuses on richer retrieval and workflows, the other on a small Python and SQLite setup.
+I build local-first AI systems that developers can inspect and run themselves. ALPURIS OS is the multi-agent simulation. EpisodAI and Episoda Core MCP are two different approaches to persistent agent memory through the Model Context Protocol: one focuses on richer retrieval and workflows, the other on a small Python and SQLite setup. Membench is the separate evaluation harness I use to measure recall, pollution, temporal freshness, and latency across MCP memory servers.
 
 
 ---
@@ -34,7 +34,7 @@ I build local-first AI systems that developers can inspect and run themselves. A
 
 ALPURIS OS is a local-first simulation and operating layer for living autonomous agent metropolises. It combines 100 AI citizens, dual-speed PIANO-style cognition, persistent world memory, real-time city systems, a streaming newsroom, command APIs, and an interactive 3D WebGL voxel city.
 
-- **Production baseline:** 46/46 tests passing.
+- **Verification:** Current test and release workflows are published in [GitHub Actions](https://github.com/lalithbuilds/alpuris-os/actions).
 - **Runtime focus:** Python backend, Three.js/WebGL frontend, server-sent events, gzip state snapshots, local workspace APIs, and Docker packaging.
 - **Recent hardening:** repo-relative runtime paths, portable production tests, and a security policy for safe deployment boundaries.
 
@@ -42,7 +42,7 @@ ALPURIS OS is a local-first simulation and operating layer for living autonomous
 
 EpisodAI is the high-performance memory layer in the ecosystem: a local MCP server for long-term agent memory, hybrid retrieval, SQLite WAL persistence, Obsidian-style knowledge workflows, and hardware-aware acceleration paths.
 
-- **Production baseline:** 73/73 tests passing.
+- **Verification:** Current test, benchmark, and release workflows are published in [GitHub Actions](https://github.com/lalithbuilds/episodai/actions).
 - **Runtime focus:** Python package, MCP tooling, HTTP bridge, vector and graph memory, benchmark scripts, multilingual docs, and security/contribution policies.
 - **Recent hardening:** HTTP gateway concurrency improved for bursty multi-agent requests, with CI wording cleaned up to avoid stale test-count claims.
 
@@ -50,7 +50,7 @@ EpisodAI is the high-performance memory layer in the ecosystem: a local MCP serv
 
 Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-backed MCP server for fast local recall without external services, cloud APIs, Docker, or embedding infrastructure.
 
-- **Production baseline:** 48/48 tests passing.
+- **Verification:** Current test and release workflows are published in [GitHub Actions](https://github.com/lalithbuilds/episoda-core-mcp/actions).
 - **Runtime focus:** standard-library Python, SQLite FTS5, local memory CLI, MCP server entrypoints, and simple offline deployment.
 - **Best fit:** agents that need reliable local memory with minimal setup and low operational risk.
 
@@ -88,16 +88,12 @@ membench-mcp is an open, stdlib-only Python harness that starts MCP memory serve
 
 ---
 
-## Recognition
+## Public project listings
 
-- **[XERJ Corpus Hub](https://github.com/xerj-org/xerj)** — selected EpisodAI's ACT-R decay, AMX throughput benchmarks and transparency work for its public index of reference code solutions that coding agents consult.
-- **Official MCP Registry:** [EpisodAI](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest) and [Episoda Core MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisoda-core-mcp/versions/latest) are active under the io.github.lalithbuilds namespace.
-- **[Glama MCP directory](https://glama.ai/mcp/servers/lalithbuilds/episodai)** — EpisodAI listed and scored (license A · quality B · maintenance B).
-- **[mcpservers.org](https://mcpservers.org/)** — EpisodAI listed in the community MCP directory.
-- **Official MCP Registry** — EpisodAI ([io.github.lalithbuilds/episodai](https://registry.modelcontextprotocol.io/v0.1/servers?search=lalithbuilds)) and Episoda Core MCP published with PyPI ownership verification.
-- **[is-a.dev](https://github.com/is-a-dev/register/pull/65187)** — `lalithbuilds.is-a.dev` domain registration under community review.
-
----
+- **Official MCP Registry:** [EpisodAI](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest) and [Episoda Core MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisoda-core-mcp/versions/latest) have public records under the `io.github.lalithbuilds` namespace.
+- **Glama:** [EpisodAI MCP server listing](https://glama.ai/mcp/servers/lalithbuilds/episodai).
+- **PyPI:** Public package records for [EpisodAI](https://pypi.org/project/episodai/), [Episoda Core MCP](https://pypi.org/project/episoda-core-mcp/), [membench-mcp](https://pypi.org/project/membench-mcp/), and [ALPURIS OS](https://pypi.org/project/alpuris-os/).
+- **Benchmark disclosure:** I maintain Membench and two evaluated memory servers. Their scores are reproducible first-party evaluations, not independent certification; see the [methodology](https://lalithbuilds.github.io/blog/how-to-read-mcp-memory-benchmarks.html) and [self-audit](https://lalithbuilds.github.io/blog/self-audit-benchmark.html).
 
 ## Continuous integration
 
