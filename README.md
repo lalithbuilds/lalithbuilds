@@ -94,6 +94,7 @@ membench-mcp is an open, stdlib-only Python harness that starts MCP memory serve
 - **Glama:** [EpisodAI MCP server listing](https://glama.ai/mcp/servers/lalithbuilds/episodai).
 - **PyPI:** Public package records for [EpisodAI](https://pypi.org/project/episodai/), [Episoda Core MCP](https://pypi.org/project/episoda-core-mcp/), [membench-mcp](https://pypi.org/project/membench-mcp/), and [ALPURIS OS](https://pypi.org/project/alpuris-os/).
 - **Benchmark disclosure:** I maintain Membench and two evaluated memory servers. Their scores are reproducible first-party evaluations, not independent certification; see the [methodology](https://lalithbuilds.github.io/blog/how-to-read-mcp-memory-benchmarks.html) and [self-audit](https://lalithbuilds.github.io/blog/self-audit-benchmark.html).
+- **Engineering notes:** [MCP memory benchmarking with Membench](https://lalithbuilds.github.io/blog/mcp-memory-benchmarking-membench.html) · [blog index](https://lalithbuilds.github.io/blog/) · [RSS feed](https://lalithbuilds.github.io/feed.xml).
 
 ## Continuous integration
 
