@@ -1,6 +1,6 @@
 # Lalith Alpuri · @lalithbuilds — AI Infrastructure Engineer
 
-**Lalith Alpuri** is an AI infrastructure engineer (Levels 1–5) and creator of **membench-mcp** (open MCP memory benchmark), **EpisodAI**, **Episoda Core MCP** and **ALPURIS OS** — agent memory, temporal supersession, cognitive decay, multi-agent simulation and local-first AI. Currently an AI Strategist in the Founder’s Office at Superhouse Education Foundation (Rojus Solutions Private Limited).
+**Lalith Alpuri** is an AI infrastructure engineer (Levels 1–5) and creator of **membench-mcp** (open MCP memory benchmark), **EpisodAI**, **Episoda Core MCP** and **ALPURIS OS** — agent memory, temporal supersession, cognitive decay, multi-agent simulation and local-first AI. Currently an AI Strategist in the Founder’s Office at Superhouse Group Education Foundation (Rojus Solutions Private Limited).
 
 [![LinkedIn: Lalith Alpuri](https://img.shields.io/badge/LinkedIn-Lalith%20Alpuri-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalith-alpuri/)
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
@@ -27,7 +27,7 @@ Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](
 
 I build local-first AI systems that developers can inspect and run themselves. ALPURIS OS is the multi-agent simulation. EpisodAI and Episoda Core MCP are two different approaches to persistent agent memory through the Model Context Protocol: one focuses on richer retrieval and workflows, the other on a small Python and SQLite setup. Membench is the separate evaluation harness I use to measure recall, pollution, temporal freshness, and latency across MCP memory servers.
 
-**Current role:** AI Strategist, Founder’s Office, at Superhouse Education Foundation. My KRA covers marketing-quality audits, pre-spend campaign simulations, parent decision journeys, competitor and catchment analysis, and executive reporting. Simulated projections are checked against observed inquiries, campus visits, and counselor feedback before they are presented as business evidence.
+**Current role:** AI Strategist in the Founder’s Office at Superhouse Group Education Foundation. My KRA covers marketing-quality audits, pre-spend campaign simulations, parent decision journeys, competitor and catchment analysis, and executive reporting. Simulated projections are checked against observed inquiries, campus visits, and counselor feedback before they are presented as business evidence.
 
 
 ---
