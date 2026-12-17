@@ -3,7 +3,7 @@
 Nashik, Maharashtra, India | lalithalpuri.work@gmail.com | +91 63038 38238 | github.com/lalithbuilds | linkedin.com/in/lalith-alpuri
 
 ## Profile
-AI infrastructure engineer building local-first systems for coding agents and decision support: MCP memory servers, multi-agent simulation, local LLM serving and fine-tuning, and simulation-based marketing/product decisions. Public work: EpisodAI, Episoda Core MCP, ALPURIS OS, membench-mcp, Sentinel/UWOF local AI lab. Currently AI/marketing systems work at Superhouse Education Foundation, Kanpur (via Rojus Solutions).
+AI infrastructure engineer building local-first systems for coding agents and decision support: MCP memory servers, multi-agent simulation, local LLM serving and fine-tuning, and simulation-based marketing/product decisions. Public work: EpisodAI, Episoda Core MCP, ALPURIS OS, membench-mcp, Sentinel/UWOF local AI lab. Currently AI/marketing systems work at Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur.
 
 ## AI Infrastructure — Levels 1–5 (what I have touched/applied)
 - **L1 Tokens, weights, latency, throughput, context window:** token/context budgeting in agent prompts and memory injection; MLX LoRA weight fine-tuning; local model tiers trading latency vs throughput; membench latency measurement; EpisodAI/Episoda built around context-window limits.
@@ -22,17 +22,17 @@ AI infrastructure engineer building local-first systems for coding agents and de
 - **Local AI:** MLX, Ollama, OpenInterpreter, LoRA fine-tuning, Apple Silicon model tiers
 
 ## Professional Experience
-**Superhouse Education Foundation, Kanpur (via Rojus Solutions) — AI & Education Marketing Systems | 2026–Present**
+**Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur — AI & Education Marketing Systems | 2026–Present**
 - Frame-by-frame audit of Drive video libraries matched to scripts; simulation-verdict workflow (500-agent + Monte Carlo) deciding Reel/Shorts concepts from existing footage; edited publish-ready Shorts/Reels; Instagram competitor research across Kanpur/Bareilly branches.
 
 **Ataraxia Pharma Pvt. Ltd. — Applied AI, Simulation & Analytics | 2026**
 - AI-assisted research and scenario analysis for wellness product planning; 1,000,000-row Monte Carlo simulation in SQLite (pricing, commissions, landed cost, margin); ranked 1,000-scenario export + HTML explorer; predictive analysis of CAC/ROAS/conversion/unit economics; competitor and scientific-evidence audits.
 
 ## Projects
+**membench-mcp — Creator/maintainer (flagship):** open, reproducible benchmark + junk audit for MCP memory servers (v0.3.1, PyPI, MIT, zero dependencies/telemetry). One declarative JSON per server, zero adapters; six suites measuring recall, pollution resistance, temporal freshness/supersession, injection resistance and latency as black boxes over stdio. Live CI-verified leaderboard (lalithbuilds.github.io/membench-mcp), ships a grep/JSONL floor baseline, first-party disclosure for EpisodAI/Episoda entries. Caught EpisodAI supersede accuracy 0.04 → fixed to 1.00.
 **EpisodAI — Creator/maintainer, 2025–Present:** local MCP memory engine, SQLite WAL, vector+trigram hybrid retrieval, knowledge graph, cognitive decay, temporal supersession, Obsidian ingestion. PyPI + MCP Registry + Glama.
 **Episoda Core MCP — Creator/maintainer:** zero-dependency Python/SQLite FTS5-BM25 offline memory server. PyPI + MCP Registry.
 **ALPURIS OS — Creator/maintainer:** local multi-agent city simulation, autonomous citizens, economy/governance, 3D WebGL voxel city, Docker. PyPI.
-**membench-mcp — Creator/maintainer:** stdlib-only black-box benchmark harness for MCP memory servers (recall, pollution, temporal freshness, injection, latency); CI-verified leaderboard; first-party disclosure.
 **Sentinel / Ray / UWOF local AI lab:** MLX/Ollama model tiers, web scout, LoRA fine-tuning, quantization and caching experiments, token-auth terminal MCP over Tailscale.
 
 ## Full-Stack Engineering

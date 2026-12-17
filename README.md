@@ -56,13 +56,14 @@ Episoda Core MCP is the lightweight memory foundation: a pure Python, SQLite-bac
 
 ---
 
-### 📏 [membench-mcp](https://github.com/lalithbuilds/membench-mcp) — Reproducible Evaluation for MCP Memory Servers
+### 📏 [membench-mcp](https://github.com/lalithbuilds/membench-mcp) — ⭐ Flagship: Reproducible Benchmark + Junk Audit for MCP Memory Servers
 
 membench-mcp is an open, stdlib-only Python harness that starts MCP memory servers over stdio as black boxes and measures recall, pollution resistance, temporal freshness (supersession / stale surfacing), and injection resistance in isolated, reproducible runs. Lalith Alpuri also maintains EpisodAI and Episoda Core MCP, two subjects on the leaderboard; treat those entries as first-party evaluations, not independent certification.
 
 - **Live CI-verified leaderboard:** weekly runs at [lalithbuilds.github.io/membench-mcp](https://lalithbuilds.github.io/membench-mcp/leaderboard.html).
 - On the membench-mcp 0.3.0 temporal suite, EpisodAI’s supersede accuracy went from [0.04](https://github.com/lalithbuilds/membench-mcp/blob/603ece9fda39184d6233a50b486c6e3304b5ce9c/leaderboard.md#temporal) to [1.00](https://github.com/lalithbuilds/membench-mcp/blob/8f7777c97a5ad0a382074269bab0a59f28a946e6/leaderboard.md#temporal). The test checks whether a correction outranks the outdated fact.
-- **Install:** `pip install membench-mcp` (PyPI: [membench-mcp](https://pypi.org/project/membench-mcp/)).
+- **Install:** `pip install membench-mcp` (PyPI v0.3.1: [membench-mcp](https://pypi.org/project/membench-mcp/)) · MIT · zero dependencies · zero telemetry · six suites: recall, pollution resistance, temporal freshness, injection resistance, latency + junk audit.
+- **Why it exists:** benchmark theatre — unverifiable vendor claims. One declarative JSON per server, zero adapters, black-box over stdio, numbers anyone can reproduce; ships a grep/JSONL floor baseline that scores recall 1.0 on clean data.
 
 ---
 
