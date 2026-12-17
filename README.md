@@ -78,6 +78,47 @@ membench-mcp is an open, stdlib-only Python harness that starts MCP memory serve
 
 ---
 
+---
+
+## AI Infrastructure — Levels 1–5, mapped to my work
+
+I think about LLM infrastructure in five levels, from tokens up to agent memory and simulation. Below is what I have actually touched or applied at each level, mapped to the projects above — honest wording, not expert claims where the work is still exploratory.
+
+### Level 1 — Tokens, weights, latency, throughput, context window
+- Token budgeting and context engineering in Ray / Sentinel prompts and EpisodAI recall injection.
+- Model weights hands-on: MLX LoRA fine-tuning on Apple Silicon in the UWOF lab.
+- Latency/throughput trade-offs: local model tiers (fast scout vs deep model); membench-mcp measures recall and latency of MCP memory servers.
+- Context window limits are the founding problem of EpisodAI and Episoda Core MCP — persistent local memory so agents are not bounded by one window.
+
+### Level 2 — Batching, KV cache, quantization, TTFT, inter-token latency
+- Batching in ALPURIS OS agent ticks and in LoRA/QLoRA fine-tuning runs (Ray 3.8 / Saluki 27B experiments).
+- KV cache / prompt caching in local serving experiments.
+- Quantization: 16-bit → 8/4/2-bit local models, trading capability for memory and speed, measured rather than assumed.
+- Time-to-first-token and inter-token latency as the metrics that decide which local tier serves a request.
+
+### Level 3 — Continuous batching, prefill vs decode, prefix caching, paged attention, tensor parallelism
+- Prefill vs decode thinking in separating scouting (prompt-heavy) from generation in the Sentinel lab.
+- Prefix caching for shared system-prompt prefixes across agent calls.
+- Paged attention as a design analogy: EpisodAI treats agent memory like paged virtual memory — decay, supersession, and retrieval instead of one flat store.
+- Tensor-parallel-style experiments: splitting a model across local machines over localhost and stitching token output back into one response.
+
+### Level 4 — Speculative decoding, disaggregated serving, KV-aware routing, expert parallelism, goodput
+- Speculative-decoding pattern applied to agents: small/fast models and mini-agents draft, a stronger model verifies and re-dispatches on failure (Sentinel/Ray tiers).
+- Disaggregated serving and KV-aware routing explored in local lab routing between model tiers.
+- Expert parallelism / MoE models run and evaluated locally.
+- Goodput — useful completed work per second after retries — as the metric for agent pipelines, not raw tokens/sec.
+
+### Level 5 — Agent memory, benchmarking the benchmark, simulation, local-first sovereignty
+- **Agent memory architecture:** EpisodAI cognitive decay, knowledge graph, hybrid retrieval — designing *forgetting*, not just storage.
+- **Temporal supersession:** corrections outranking stale facts; published a poor first score (0.04) in membench, then fixed it to 1.00.
+- **Benchmarking the benchmark:** membench-mcp measures MCP memory servers as black boxes, including my own, with first-party disclosure.
+- **Simulation-based decisions:** ALPURIS OS multi-agent simulation (100–500 agents) and Monte Carlo iteration (billions of cell-season replications) used to decide real marketing and product choices before spending.
+- **Local-first sovereignty:** zero-telemetry, offline MCP servers; a token-authenticated terminal MCP server over Tailscale for scoped remote access to my own machine.
+- **Multi-agent orchestration:** Ray / Sentinel local lab routing scouts, deep models, and tools.
+
+*Not claimed: training foundation models from scratch, CUDA kernel development, or distributed training at datacenter scale.*
+
+
 ## Engineering Principles
 
 - **Local-first sovereignty:** prefer local storage, local inference, and inspectable runtime state before cloud dependencies.
