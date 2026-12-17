@@ -1,4 +1,6 @@
-# Lalith Alpuri · @lalithbuilds
+# Lalith Alpuri · @lalithbuilds — AI Infrastructure Engineer
+
+**Lalith Alpuri** is an AI infrastructure engineer (Levels 1–5) and creator of **membench-mcp** (open MCP memory benchmark), **EpisodAI**, **Episoda Core MCP** and **ALPURIS OS** — agent memory, temporal supersession, cognitive decay, multi-agent simulation and local-first AI. Currently at Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur.
 
 [![LinkedIn: Lalith Alpuri](https://img.shields.io/badge/LinkedIn-Lalith%20Alpuri-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalith-alpuri/)
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
