@@ -1,9 +1,9 @@
 # LALITH ALPURI
-**AI Infrastructure Engineer · MCP Servers · Local Agent Memory**
-Nashik, Maharashtra, India | lalithalpuri.work@gmail.com | +91 63038 38238 | github.com/lalithbuilds | linkedin.com/in/lalith-alpuri
+**AI Strategist · AI Infrastructure Engineer · MCP Servers · Local Agent Memory**
+Kanpur, Uttar Pradesh, India | lalithalpuri.work@gmail.com | +91 63038 38238 | github.com/lalithbuilds | linkedin.com/in/lalith-alpuri
 
 ## Profile
-AI infrastructure engineer building local-first systems for coding agents and decision support: MCP memory servers, multi-agent simulation, local LLM serving and fine-tuning, and simulation-based marketing/product decisions. Public work: EpisodAI, Episoda Core MCP, ALPURIS OS, membench-mcp, Sentinel/UWOF local AI lab. Currently AI/marketing systems work at Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur.
+AI infrastructure engineer building local-first systems for coding agents and decision support: MCP memory servers, multi-agent simulation, local LLM serving and fine-tuning, and simulation-based marketing/product decisions. Public work: EpisodAI, Episoda Core MCP, ALPURIS OS, membench-mcp, Sentinel/UWOF local AI lab. Currently AI Strategist at Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur (joined 1 December 2026).
 
 ## AI Infrastructure — Levels 1–5 (what I have touched/applied)
 - **L1 Tokens, weights, latency, throughput, context window:** token/context budgeting in agent prompts and memory injection; MLX LoRA weight fine-tuning; local model tiers trading latency vs throughput; membench latency measurement; EpisodAI/Episoda built around context-window limits.
@@ -22,10 +22,11 @@ AI infrastructure engineer building local-first systems for coding agents and de
 - **Local AI:** MLX, Ollama, OpenInterpreter, LoRA fine-tuning, Apple Silicon model tiers
 
 ## Professional Experience
-**Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur — AI & Education Marketing Systems | 2026–Present**
+**Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur — AI Strategist | Dec 2026–Present**
+- 13-point KRA: ad validation/hook review, grade-level audience messaging, funnel audit, pipeline modelling, parent personas, pre-spend creative simulation, catchment mapping, competitor simulations, reality checks, message fatigue, channel mix, forensic channel audit, reporting cadence.
 - Frame-by-frame audit of Drive video libraries matched to scripts; simulation-verdict workflow (500-agent + Monte Carlo) deciding Reel/Shorts concepts from existing footage; edited publish-ready Shorts/Reels; Instagram competitor research across Kanpur/Bareilly branches.
 
-**Ataraxia Pharma Pvt. Ltd. — Applied AI, Simulation & Analytics | 2026**
+**Ataraxia Pharma Pvt. Ltd. — Applied AI, Simulation & Analytics | Aug–Oct 2026 (18 Aug–31 Oct 2026)**
 - AI-assisted research and scenario analysis for wellness product planning; 1,000,000-row Monte Carlo simulation in SQLite (pricing, commissions, landed cost, margin); ranked 1,000-scenario export + HTML explorer; predictive analysis of CAC/ROAS/conversion/unit economics; competitor and scientific-evidence audits.
 
 ## Projects
@@ -39,11 +40,12 @@ AI infrastructure engineer building local-first systems for coding agents and de
 Independent Full-Stack Developer, 2025–2026: React + Spring Boot, SOLID, SQL/Hibernate schemas, REST with global exception handling, Postman validation, manual QA + Selenium.
 
 ## Education & Certification
-- Java Full Stack Development Certification — KodNest, Bengaluru
+- Java Full Stack Development Certification — KodNest, Bengaluru (Credential ID: KODNT8QL4, May 2026)
 - B.Com in Computer Application — Rayalaseema University
 - Oracle Fusion AI Agent Studio Certified Foundations Associate (1Z0-1145-1), Oct 2026
 - Oracle Cloud Infrastructure Certified Foundations Associate (1Z0-1085-26), Oct 2026–2028
 - Claude Academy: AI Fluency for Builders; Building with the Claude API, Oct 2026
+- Forage job simulations, Oct 2026: BCG X Generative AI; Vista Equity Partners AI in Action; Datacom Automation AI; EAB Generative AI Proposal; Deloitte Cyber
 
 ## Links
 GitHub: https://github.com/lalithbuilds · https://lalithbuilds.github.io/ · LinkedIn: https://www.linkedin.com/in/lalith-alpuri/

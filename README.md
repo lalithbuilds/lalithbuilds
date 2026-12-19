@@ -1,6 +1,6 @@
 # Lalith Alpuri · @lalithbuilds — AI Infrastructure Engineer
 
-**Lalith Alpuri** is an AI infrastructure engineer (Levels 1–5) and creator of **membench-mcp** (open MCP memory benchmark), **EpisodAI**, **Episoda Core MCP** and **ALPURIS OS** — agent memory, temporal supersession, cognitive decay, multi-agent simulation and local-first AI. Currently an AI Strategist in the Founder’s Office at Superhouse Group Education Foundation (Rojus Solutions Private Limited).
+**Lalith Alpuri** is an AI infrastructure engineer (Levels 1–5) and creator of **membench-mcp** (open MCP memory benchmark), **EpisodAI**, **Episoda Core MCP** and **ALPURIS OS** — agent memory, temporal supersession, cognitive decay, multi-agent simulation and local-first AI. Currently an AI Strategist in the Founder’s Office at Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur (joined 1 December 2026).
 
 [![LinkedIn: Lalith Alpuri](https://img.shields.io/badge/LinkedIn-Lalith%20Alpuri-0A66C2.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lalith-alpuri/)
 [![GitHub: @lalithbuilds](https://img.shields.io/badge/GitHub-lalithbuilds-181717.svg?logo=github&logoColor=white)](https://github.com/lalithbuilds)
@@ -11,7 +11,7 @@
 [![EpisodAI on MCP Registry](https://img.shields.io/badge/MCP%20Registry-EpisodAI-4C72B0.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest)
 [![EpisodAI: listed on Glama](https://img.shields.io/badge/Glama-EpisodAI%20listed-0EA5A5.svg)](https://glama.ai/mcp/servers/lalithbuilds/episodai)
 
-**Lalith Alpuri (also written Alpuri Lalith) · Nashik, Maharashtra, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
+**Lalith Alpuri (also written Alpuri Lalith) · Kanpur, Uttar Pradesh, India · AI Systems Engineer · Open-Source Developer · @lalithbuilds**
 
 Creator of [ALPURIS OS](https://github.com/lalithbuilds/alpuris-os), [EpisodAI](https://github.com/lalithbuilds/episodai), [Episoda Core MCP](https://github.com/lalithbuilds/episoda-core-mcp), and [membench-mcp](https://github.com/lalithbuilds/membench-mcp). Building autonomous multi-agent runtimes and local memory tools for AI developers.
 
