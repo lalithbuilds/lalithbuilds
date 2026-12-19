@@ -20,6 +20,7 @@ AI infrastructure engineer building local-first systems for coding agents and de
 - **Frontend:** React, Next.js, HTML, CSS, WebGL
 - **Delivery:** Docker, Kubernetes, Git/GitHub, GitHub Actions, Postman, Selenium, HLD/LLD, DSA
 - **Local AI:** MLX, Ollama, OpenInterpreter, LoRA fine-tuning, Apple Silicon model tiers
+- **Security & forensics:** reverse engineering with REA (Reverse Engineer Anything), Ghidra, JADX; JS/static analysis, website/lead-path forensic audits, claim-by-claim verification
 
 ## Professional Experience
 **Superhouse Group Education Foundation (Rojus Solutions Private Limited), Kanpur — AI Strategist | Dec 2026–Present**
@@ -30,9 +31,9 @@ AI infrastructure engineer building local-first systems for coding agents and de
 - AI-assisted research and scenario analysis for wellness product planning; 1,000,000-row Monte Carlo simulation in SQLite (pricing, commissions, landed cost, margin); ranked 1,000-scenario export + HTML explorer; predictive analysis of CAC/ROAS/conversion/unit economics; competitor and scientific-evidence audits.
 
 ## Projects
-**membench-mcp — Creator/maintainer (flagship):** open, reproducible benchmark + junk audit for MCP memory servers (v0.3.1, PyPI, MIT, zero dependencies/telemetry). One declarative JSON per server, zero adapters; six suites measuring recall, pollution resistance, temporal freshness/supersession, injection resistance and latency as black boxes over stdio. Live CI-verified leaderboard (lalithbuilds.github.io/membench-mcp), ships a grep/JSONL floor baseline, first-party disclosure for EpisodAI/Episoda entries. Caught EpisodAI supersede accuracy 0.04 → fixed to 1.00.
-**EpisodAI — Creator/maintainer, 2025–Present:** local MCP memory engine, SQLite WAL, vector+trigram hybrid retrieval, knowledge graph, cognitive decay, temporal supersession, Obsidian ingestion. PyPI + MCP Registry + Glama.
-**Episoda Core MCP — Creator/maintainer:** zero-dependency Python/SQLite FTS5-BM25 offline memory server. PyPI + MCP Registry.
+**membench-mcp — Creator/maintainer (flagship):** open, reproducible benchmark + junk audit for MCP memory servers (v0.3.1, PyPI, MIT, zero dependencies/telemetry). One declarative JSON per server, zero adapters; six suites measuring recall, pollution resistance, temporal freshness/supersession, injection resistance and latency as black boxes over stdio. Live CI-verified leaderboard (lalithbuilds.github.io/membench-mcp), ships a grep/JSONL floor baseline, first-party disclosure for EpisodAI/Episoda entries. Caught EpisodAI supersede accuracy 0.04 → fixed to 1.00. Listed on the M8ven Trust Index (Dec 2026).
+**EpisodAI — Creator/maintainer, 2025–Present:** local MCP memory engine, SQLite WAL, vector+trigram hybrid retrieval, knowledge graph, cognitive decay, temporal supersession, Obsidian ingestion. PyPI + MCP Registry + Glama; accepted into the TensorBlock MCP Index (Dec 2026, badge merged in README).
+**Episoda Core MCP — Creator/maintainer:** zero-dependency Python/SQLite FTS5-BM25 offline memory server. PyPI + MCP Registry; listed on the mcprush MCP marketplace (Dec 2026).
 **ALPURIS OS — Creator/maintainer:** local multi-agent city simulation, autonomous citizens, economy/governance, 3D WebGL voxel city, Docker. PyPI.
 **Sentinel / Ray / UWOF local AI lab:** MLX/Ollama model tiers, web scout, LoRA fine-tuning, quantization and caching experiments, token-auth terminal MCP over Tailscale.
 

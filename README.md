@@ -130,12 +130,16 @@ I think about LLM infrastructure in five levels, from tokens up to agent memory 
 - **Memory as infrastructure:** treat agent memory as a durable substrate with clear retrieval, decay, and audit behavior.
 - **Production claims need verification:** back public claims with tests, benchmarks, CI, security notes, or explicit limitations.
 - **Agent systems need guardrails:** expose powerful tools through scoped APIs, documented boundaries, and recoverable workflows.
+- **Reverse engineering & forensics:** REA (Reverse Engineer Anything) with Ghidra/JADX for JS/static and binary analysis, used in claim-by-claim website and lead-path forensic audits.
 - **Fast iteration, clean evidence:** ship improvements with passing tests and repository state that matches GitHub.
 
 ---
 
 ## Public project listings
 
+- **TensorBlock MCP Index:** [EpisodAI accepted into the TensorBlock MCP Index](https://www.tensorblock.co/mcp/servers/github-lalithbuilds-episodai-7ffaf3b5) (Dec 2026), with the TensorBlock badge merged into the EpisodAI README.
+- **M8ven Trust Index:** membench-mcp listed on the M8ven Trust Index (Dec 2026).
+- **mcprush:** Episoda Core MCP listed on the mcprush MCP marketplace (Dec 2026).
 - **Official MCP Registry:** [EpisodAI](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisodai/versions/latest) and [Episoda Core MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lalithbuilds%2Fepisoda-core-mcp/versions/latest) have public records under the `io.github.lalithbuilds` namespace.
 - **Glama:** [EpisodAI MCP server listing](https://glama.ai/mcp/servers/lalithbuilds/episodai).
 - **PyPI:** Public package records for [EpisodAI](https://pypi.org/project/episodai/), [Episoda Core MCP](https://pypi.org/project/episoda-core-mcp/), [membench-mcp](https://pypi.org/project/membench-mcp/), and [ALPURIS OS](https://pypi.org/project/alpuris-os/).
